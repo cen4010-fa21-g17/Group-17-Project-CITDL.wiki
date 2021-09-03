@@ -47,7 +47,7 @@ Now you will create a new Branch. The purpose is to keep the main copy of the re
 
 Because you have created a Branch for your **local** copy of the repository on your computer, you need to publish this change to the **remote** repository, which is the repository at github.com.
 
-6. Simply click, **Publish branch**. And from here you make your changes to the copy on your computer. This leads us to Part 3.
+6. Simply click, **Publish branch**. And from here you make your changes to the copy on your computer.
 
 ![Publish the new branch](https://github.com/cen4010-fa21-g17/Group-17-project/blob/0aed50a9bff052194b6d83b0e200df9aae6776b5/github-deskto-howto/B4EDBB74-99A8-4537-9A31-1ACDA486DB09.png)
 
