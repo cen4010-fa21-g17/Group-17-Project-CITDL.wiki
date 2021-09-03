@@ -50,6 +50,10 @@ Because you have created a Branch for your **local** copy of the repository on y
 
 ![Publish the new branch](https://github.com/cen4010-fa21-g17/Group-17-project/blob/0aed50a9bff052194b6d83b0e200df9aae6776b5/github-deskto-howto/B4EDBB74-99A8-4537-9A31-1ACDA486DB09.png)
 
+You should see an option to **Create Pull Request**. At this point, you can make the changes to the files in your **local** copy. You will not create a pull request until you have finalized all your changes. But one important note: As you make changes it is important to `commit` changes along the way. The whole purpose of utilizing Git and GitHub together is to maintain version control of changes backward and forward in time. The more changes you make to several lines of code, the more commits you will want to make along the way. Commits are to software development projects as Command + Save (or Control + Save) is to a file.
+
 ## Part 3: Edit and push your changes to GitHub
+
+
 
 Next: How To Edit and Upload My Page To My LAMP Account
