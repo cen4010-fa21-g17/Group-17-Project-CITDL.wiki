@@ -4,15 +4,14 @@
 - [ ] Part 2: Fork and clone the team website repository to your repository
 - [ ] Part 3: Edit and merge your work back to the team repository
 
-***
-NOTE: To keep this document brief, I will refer you to the source documentation wherever possible in the following steps.
-***
-## Part 1: Download GitHub Desktop
+## Part 1: Download and install GitHub Desktop
 
 1. Download the desktop application from [desktop.github.com](https://desktop.github.com/)
 2. Install it. (If you run into trouble, refer to [GitHub Docs - Installing and authenticating](https://docs.github.com/en/desktop/installing-and-configuring-github-desktop/overview/getting-started-with-github-desktop#part-1-installing-and-authenticating))
+3. Follow the program's instructions for
 
 ## Part 2: Fork and clone the team repository
+
 1. Sign in to GitHub through GitHub Desktop.
 
 ![GitHub Desktop sign-in](https://github.com/cen4010-fa21-g17/Group-17-project/blob/cd0524d5390d31cdd7225e0efb8abca8b2f641b0/github-deskto-howto/Screen%20Shot%202021-09-02%20at%206.52.12%20PM.png)
@@ -63,16 +62,15 @@ Notice in the image above that I can open a code editor by clicking **Open in Vi
 Note: We can make several commits for several changes over the course of writing code without having to push the commits right away to the **remote** repository. In fact, it is common practice. Just make sure that at the end of a long session of many commits to push them all before walking away from your computer for the sake of good practice; that is, to maintain redundancy of the code. Another way to state this is to keep the local and remote repositories "even" with each other.
 ***
 
-## Part 3: Edit and merge your changes to the remote repository
+## Part 3: Edit, commit, and merge your changes to the remote repository
 
-From here let us assume that you have completed some changes and want to `merge` the temporary branch you created in [Part 2](https://github.com/cen4010-fa21-g17/Group-17-project/wiki/How-To-Customize-My-Member-Page/_edit#part-2-fork-and-clone-the-team-repository) with the **main** branch. This process is achieved by creating a pull request. **Create Pull Request** occurs in two sequential steps: 
-1. It pushes the **local** changes on the temporary branch to the remote temporary branch of the same name.
-2. It allows you to review the changes you've made on the temporary branch, merge it into the **main** branch, and delete the temporary branch.
-___
-NOTE: The changes that you need to make for the team website will be addressed in the next how-to. My advice is to stick with the remainder of this how-to, _then_ move on to apply what we are about to review. The goal is to give you a start-to-finish big picture so that you see how the technology works together; that is, Git, GitHub, and your editor of choice. I believe this approach is best at this point because the actual changes needed will deviate too far from the purpose of this tree part how-to
-___
+#### Steps Summary:
+* Edit a file in the **local** folder (directory).
+* Commit the change(s).
+* Merge the commit(s) to the **main** branch.
 
-1. Now that we have completed our hypothetical changes, we are going to create a `pull` request.
+1. Open a code editor and navigate to the folder containing the **local** repository. (Or you can click the button within GitHub Desktop that begins with **Open in...**, if the option is available for you to launch your preferred code editor on your computer.)
+
 
 
 
