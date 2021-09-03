@@ -1,8 +1,8 @@
 ## Overview
 **We will do the following:**
-- [ ] [Part 1: Download and install the GitHub (GUI Application)]()
-- [ ] [Part 2: Fork and clone the team website repository to your repository]()
-- [ ] [Part 3: Edit and merge your work back to the team repository]()
+- [ ] [Part 1: Download and install the GitHub (GUI Application)](https://github.com/cen4010-fa21-g17/Group-17-project/wiki/How-To-Set-Up-and-Use-Git-&-GitHub-(GUI-Option)#part-1-download-and-install-github-desktop)
+- [ ] [Part 2: Fork and clone the team website repository to your repository](https://github.com/cen4010-fa21-g17/Group-17-project/wiki/How-To-Set-Up-and-Use-Git-&-GitHub-(GUI-Option)#part-2-fork-and-clone-the-team-repository)
+- [ ] [Part 3: Edit and merge your work back to the team repository](https://github.com/cen4010-fa21-g17/Group-17-project/wiki/How-To-Set-Up-and-Use-Git-&-GitHub-(GUI-Option)#part-3-edit-commit-and-merge-your-changes-to-the-remote-repository)
 
 ## Part 1: Download and install GitHub Desktop
 
@@ -68,6 +68,7 @@ Note: We can make several commits for several changes over the course of writing
 * Edit a file in the **local** folder (directory).
 * Commit the change(s).
 * Merge the commit(s) to the **main** branch.
+***
 
 1. Open a code editor and navigate to the folder containing the **local** repository. (Or you can click the button within GitHub Desktop that begins with **Open in...**, if the option is available for you to launch your preferred code editor on your computer. If so, by clicking it, your editor will load the repository for you to edit right away.)
 
