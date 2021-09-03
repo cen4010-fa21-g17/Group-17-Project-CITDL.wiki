@@ -77,5 +77,5 @@ Note: We can make several commits for several changes over the course of writing
 
 
 ***
-### Next: [How To Upload My Page To My FAU LAMP Account](https://github.com/cen4010-fa21-g17/Group-17-project/wiki/How-To-Prepare-and-Upload-My-Page-To-My-LAMP-Account)
+### Next: [How To Upload My Page To My FAU LAMP Account](https://github.com/cen4010-fa21-g17/Group-17-project/wiki/How-To-Upload-My-Page-To-My-FAU-LAMP-Account)
 ***
