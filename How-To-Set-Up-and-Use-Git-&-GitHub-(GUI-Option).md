@@ -67,9 +67,12 @@ Note: We can make several commits for several changes over the course of writing
 
 From here let us assume that you have completed some changes and want to `merge` the temporary branch you created in [Part 2](https://github.com/cen4010-fa21-g17/Group-17-project/wiki/How-To-Customize-My-Member-Page/_edit#part-2-fork-and-clone-the-team-repository) with the **main** branch. This process is achieved by creating a pull request. **Create Pull Request** occurs in two sequential steps: 
 1. It pushes the **local** changes on the temporary branch to the remote temporary branch of the same name.
-2. It allows you to review the changes and merge them.
+2. It allows you to review the changes you've made on the temporary branch, merge it into the **main** branch, and delete the temporary branch.
+___
+NOTE: The changes that you need to make for the team website will be addressed in the next how-to. My advice is to stick with the remainder of this how-to, _then_ move on to apply what we are about to review. The goal is to give you a start-to-finish big picture so that you see how the technology works together; that is, Git, GitHub, and your editor of choice. I believe this approach is best at this point because the actual changes needed will deviate too far from the purpose of this tree part how-to
+___
 
-
+1. Now that we have completed our hypothetical changes, we are going to create a `pull` request.
 
 
 
