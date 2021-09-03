@@ -11,7 +11,7 @@ To keep this document brief, I will refer you to the source documentation wherev
 ## Part 1: Download GitHub Desktop
 
 1. Download the desktop application from [desktop.github.com](https://desktop.github.com/)
-2. Follow the step-by-step installation instructions here, if needed: [Getting started with GitHub Desktop](https://docs.github.com/en/desktop).
+2. Follow the step-by-step installation instructions here, if needed: [Getting started with GitHub Desktop](https://drive.google.com/file/d/1elW7MZf9CZq_HP_fNCEgzJsiuBBRtl68/view?usp=sharing).
 
 ## Part 2: Fork and clone the team repository
 1. Sign in to GitHub through GitHub Desktop
