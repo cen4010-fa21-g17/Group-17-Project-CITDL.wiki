@@ -13,7 +13,7 @@ NOTE: To keep this document brief, I will refer you to the source documentation 
 2. Install it. (If you run into trouble, refer to [GitHub Docs - Installing and authenticating](https://docs.github.com/en/desktop/installing-and-configuring-github-desktop/overview/getting-started-with-github-desktop#part-1-installing-and-authenticating))
 
 ## Part 2: Fork and clone the team repository
-1. Sign in to GitHub through GitHub Desktop
+1. Sign in to GitHub through GitHub Desktop.
 
 ![GitHub Desktop sign-in](https://github.com/cen4010-fa21-g17/Group-17-project/blob/cd0524d5390d31cdd7225e0efb8abca8b2f641b0/github-deskto-howto/Screen%20Shot%202021-09-02%20at%206.52.12%20PM.png)
 
@@ -41,13 +41,13 @@ Now you will create a new Branch. The purpose is to keep the main copy of the re
 
 ![Create a New Branch](https://github.com/cen4010-fa21-g17/Group-17-project/blob/cd0524d5390d31cdd7225e0efb8abca8b2f641b0/github-deskto-howto/Screen%20Shot%202021-09-02%20at%206.59.55%20PM.png)
 
-5. Name the branch. (Example: 'update' or 'change-one' Use a hyphen `-` for a name with more than one word.)
+6. Name the branch. (Example: 'update' or 'change-one' Use a hyphen `-` for a name with more than one word.)
 
 ![Create and name the new branch](https://github.com/cen4010-fa21-g17/Group-17-project/blob/7e7c87380c89171edb9f3a68236c9fd268d9b8d7/github-deskto-howto/9211EA25-F2A7-497A-81AE-C9784283E6CF.png)
 
 Because you have created a Branch for your **local** copy of the repository on your computer, you need to publish this change to the **remote** repository, which is the repository at github.com.
 
-6. Simply click, **Publish branch**. And from here you make your changes to the copy on your computer.
+7. Simply click, **Publish branch**. And from here you make your changes to the copy on your computer.
 
 ![Publish the new branch](https://github.com/cen4010-fa21-g17/Group-17-project/blob/0aed50a9bff052194b6d83b0e200df9aae6776b5/github-deskto-howto/B4EDBB74-99A8-4537-9A31-1ACDA486DB09.png)
 
