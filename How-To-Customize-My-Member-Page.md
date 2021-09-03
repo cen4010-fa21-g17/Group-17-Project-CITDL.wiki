@@ -2,12 +2,11 @@
 **We will do the following:**
 - [ ] Part 1: Download and install the GitHub (GUI Application)
 - [ ] Part 2: Fork and clone the team website repository to your repository
-- [ ] Part 3: Edit and push your work back to the team repository
+- [ ] Part 3: Edit and merge your work back to the team repository
 
-IMPORTANT NOTE |
--------------- |
-To keep this document brief, I will refer you to the source documentation wherever possible in the following steps. |
-
+***
+NOTE: To keep this document brief, I will refer you to the source documentation wherever possible in the following steps.
+***
 ## Part 1: Download GitHub Desktop
 
 1. Download the desktop application from [desktop.github.com](https://desktop.github.com/)
@@ -50,9 +49,26 @@ Because you have created a Branch for your **local** copy of the repository on y
 
 ![Publish the new branch](https://github.com/cen4010-fa21-g17/Group-17-project/blob/0aed50a9bff052194b6d83b0e200df9aae6776b5/github-deskto-howto/B4EDBB74-99A8-4537-9A31-1ACDA486DB09.png)
 
-You should see an option to **Create Pull Request**. At this point, you can make the changes to the files in your **local** copy. You will not create a pull request until you have finalized all your changes. But one important note: As you make changes it is important to `commit` changes along the way. The whole purpose of utilizing Git and GitHub together is to maintain version control of changes backward and forward in time. The more changes you make to several lines of code, the more commits you will want to make along the way. Commits are to software development projects as Command + Save (or Control + Save) is to a file.
+You should see an option to **Create Pull Request**. 
 
-## Part 3: Edit and push your changes to GitHub
+![Create Pull Request](https://github.com/cen4010-fa21-g17/Group-17-project/blob/df615ba1fa469fed91bc58532c448f29bc2a37d0/github-deskto-howto/BA100483-1B90-48B0-A0CA-8A6FC9E153D1.png)
+
+At this point, you can make the changes to the files in your **local** copy. You will not create a pull request until you have finalized all your changes. It is good practice that after editing several lines of code to `commit` the changes. The whole purpose of utilizing Git and GitHub together is to maintain version control of changes backward and forward in time. The more changes you make to several lines of code, the more commits you will want to make along the way. Commits are to software development projects as Command + Save (or Control + Save) is to a file.
+
+Notice in the image above that I can open a code editor by clicking **Open in Visual Studio Code** in my case for this demonstration. However, you can use whatever default editor shows up in GitHub Desktop on your computer or you can bypass it altogether by opening an editor and navigating to the folder (directory) on your computer that contains the local repository. Either achieves the same result.
+
+***
+Note: We can make several commits for several changes over the course of writing code without having to push the commits right away to the **remote** repository. In fact, it is common practice. Just make sure that at the end of a long session of many commits to push them all before walking away from your computer for the sake of good practice; that is, to maintain redundancy of the code. Another way to state this is to keep the local and remote repositories "even" with each other.
+***
+
+## Part 3: Edit and merge your changes to the remote repository
+
+From here let us assume that you have completed some changes and want to `merge` the temporary branch you created in Part 2 with the **main** branch. This process is achieved by creating a pull request. **Create Pull Request** occurs in two sequential steps: 
+1. It pushes the **local** changes on the temporary branch to the remote temporary branch of the same name.
+2. It allows you to review the changes and merge them.
+
+
+
 
 
 
