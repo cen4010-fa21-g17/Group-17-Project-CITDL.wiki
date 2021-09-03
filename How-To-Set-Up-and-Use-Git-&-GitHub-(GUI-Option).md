@@ -1,8 +1,8 @@
 ## Overview
 **We will do the following:**
-- [ ] [Part 1: Download and install the GitHub (GUI Application)](https://github.com/cen4010-fa21-g17/Group-17-project/wiki/How-To-Set-Up-and-Use-Git-%26-GitHub-%28GUI-Option%29/_edit#part-1-download-and-install-github-desktop)
-- [ ] [Part 2: Fork and clone the team website repository to your repository](https://github.com/cen4010-fa21-g17/Group-17-project/wiki/How-To-Set-Up-and-Use-Git-&-GitHub-(GUI-Option)#part-2-fork-and-clone-the-team-repository)
-- [ ] [Part 3: Edit and merge your work back to the team repository](https://github.com/cen4010-fa21-g17/Group-17-project/wiki/How-To-Set-Up-and-Use-Git-%26-GitHub-%28GUI-Option%29/_edit#part-3-edit-commit-and-merge-your-changes-to-the-remote-repository)
+- [ ] [Part 1: Download and install the GitHub (GUI Application)]()
+- [ ] [Part 2: Fork and clone the team website repository to your repository]()
+- [ ] [Part 3: Edit and merge your work back to the team repository]()
 
 ## Part 1: Download and install GitHub Desktop
 
