@@ -21,7 +21,9 @@ NOTE: To keep this document brief, I will refer you to the source documentation 
 
 ![Configure Git](https://github.com/cen4010-fa21-g17/Group-17-project/blob/cd0524d5390d31cdd7225e0efb8abca8b2f641b0/github-deskto-howto/Screen%20Shot%202021-09-02%20at%206.52.34%20PM.png)
 
+***
 **IMPORTANT:** At this point, you should have already added the team's GitHub organization ([cen4010-fa21-g17](https://github.com/cen4010-fa21-g17)) to your account.
+***
 
 3. Begin typing the course number in the text field as shown below. Select, **cen4010-fa21-g17/Grou-17-project** and click **Clone cen4010-fa21-g17/Grou-17-project**.
 
@@ -63,7 +65,7 @@ Note: We can make several commits for several changes over the course of writing
 
 ## Part 3: Edit and merge your changes to the remote repository
 
-From here let us assume that you have completed some changes and want to `merge` the temporary branch you created in Part 2 with the **main** branch. This process is achieved by creating a pull request. **Create Pull Request** occurs in two sequential steps: 
+From here let us assume that you have completed some changes and want to `merge` the temporary branch you created in [Part 2](https://github.com/cen4010-fa21-g17/Group-17-project/wiki/How-To-Customize-My-Member-Page/_edit#part-2-fork-and-clone-the-team-repository) with the **main** branch. This process is achieved by creating a pull request. **Create Pull Request** occurs in two sequential steps: 
 1. It pushes the **local** changes on the temporary branch to the remote temporary branch of the same name.
 2. It allows you to review the changes and merge them.
 
@@ -71,5 +73,6 @@ From here let us assume that you have completed some changes and want to `merge`
 
 
 
-
-Next: How To Edit and Upload My Page To My LAMP Account
+***
+### Next: [How To Edit and Upload My Page To My FAU LAMP Account](https://github.com/cen4010-fa21-g17/Group-17-project/wiki/How-To-Prepare-and-Upload-My-Page-To-My-LAMP-Account)
+***
