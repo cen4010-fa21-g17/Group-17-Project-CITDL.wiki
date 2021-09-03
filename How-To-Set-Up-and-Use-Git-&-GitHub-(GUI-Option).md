@@ -69,7 +69,9 @@ Note: We can make several commits for several changes over the course of writing
 * Commit the change(s).
 * Merge the commit(s) to the **main** branch.
 
-1. Open a code editor and navigate to the folder containing the **local** repository. (Or you can click the button within GitHub Desktop that begins with **Open in...**, if the option is available for you to launch your preferred code editor on your computer.)
+1. Open a code editor and navigate to the folder containing the **local** repository. (Or you can click the button within GitHub Desktop that begins with **Open in...**, if the option is available for you to launch your preferred code editor on your computer. If so, by clicking it, your editor will load the repository for you to edit right away.)
+
+2. 
 
 
 
