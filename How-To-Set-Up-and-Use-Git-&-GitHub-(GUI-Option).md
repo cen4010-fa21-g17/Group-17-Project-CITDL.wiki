@@ -94,7 +94,11 @@ Note: We can make several commits for several changes over the course of writing
 
 This is the file that you will edit in place, commit, and merge to the team repository.
 
-2a. Before making any changes inside the template, duplicate the file within your editor and rename it with your full name in this format: _first-last_. *Save* the change. You should have two files in the _team_ folder: one in your name and the original template.
+2a. Before making any changes inside the template, duplicate the file within your editor and rename it with your full name in this format: _first-last_.
+ 
+2b. *Save* the change. 
+
+You should have two files in the _team_ folder: one in your name and the original template.
 
 3. Open your renamed file in the editor.
 
