@@ -33,7 +33,7 @@
 
 ![Clone](https://github.com/cen4010-fa21-g17/Group-17-project/blob/cd0524d5390d31cdd7225e0efb8abca8b2f641b0/github-deskto-howto/Screen%20Shot%202021-09-02%20at%206.58.19%20PM.png)
 
-You should immediately see that there are no local changes. 
+You should immediately see that there are no local changes and that you are on the **main** branch in your **local** copy of the **remote** repository.
 
 ![No local changes on main branch](https://github.com/cen4010-fa21-g17/Group-17-project/blob/391b110cb87f5667cf1571f4d02b7c9182c70fec/github-deskto-howto/Screen%20Shot%202021-09-02%20at%206.59.18%20PM.png)
 
