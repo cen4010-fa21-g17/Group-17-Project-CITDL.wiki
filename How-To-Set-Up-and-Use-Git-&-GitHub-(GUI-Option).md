@@ -203,10 +203,10 @@ Now you should see an option appear that reads **Create Pull Request** as shown 
 You've completed this how-to.
 ***
 
-In the next how-to we will...
-*Copy your now edited local copy to the **root** of your FAU LAMP server account using the FTP protocol program called _WinSCP_
-*Modify the file structure of the uploaded files to ensure proper page rendering
-*Update the links in your page's source code to ensure seamless navigation between your page and the team web page.
+**In the next how-to we will...**
+* Copy your now edited local copy to the **root** of your FAU LAMP server account using the FTP protocol program called _WinSCP_
+* Modify the file structure of the uploaded files to ensure proper page rendering
+* Update the links in your page's source code to ensure seamless navigation between your page and the team web page.
 
 
 ***
