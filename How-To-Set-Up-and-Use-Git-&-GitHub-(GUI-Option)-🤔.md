@@ -91,7 +91,7 @@ This is the file that you will edit in place, commit, and merge to the team repo
 
 2a. Before making any changes inside the template, duplicate the file within your editor and rename it with your full name in this format: _first-last_.
  
-2b. *Save* the change. 
+2b. **Save** the change. 
 
 You should have two files in the _team_ folder: one in your name and the original template.
 
@@ -162,11 +162,12 @@ By clicking on the file listed in the left pane, all of the recorded changes wil
 10. Let's `commit` the changes.
 
 10a. You can add a note of changes in the bottom left text field shown in the image above.
+
 10b. Click the button that reads **Commit to [branch-name]** to commit the change.
 
 > 🧑‍💻 **IMPORTANT:** Committing does not mean the **local** copy was added to the **remote** repository. Also, note that until we push the commit(s) to the remote (also called the `origin`) the **local** and **remote** repositories on your temporary branch are considered "uneven." But this unevenness is handled by the next step. Finally, ever since we created the new branch we have been working on that branch. What we do next "pushes" (that is, copies) the changes to the **remote** side of the temporary branch--NOT the **main**. Changes to the **main** will not occur until we fulfill the `merge` operation in the next block of instructions.
 
-You should see a screen that looks like the image below.
+11. Click **Push origin**.
 
 ![Push Origin Option](https://github.com/cen4010-fa21-g17/Group-17-project/blob/391b110cb87f5667cf1571f4d02b7c9182c70fec/github-deskto-howto/BEAD8EB7-6E7D-4297-9683-E0A7958E6BC9.png)
 
