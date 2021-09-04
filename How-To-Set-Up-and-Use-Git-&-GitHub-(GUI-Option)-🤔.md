@@ -4,7 +4,7 @@
 - [ ] [Part 2: Fork and clone the team website repository to your repository](https://github.com/cen4010-fa21-g17/Group-17-project/wiki/How-To-Set-Up-and-Use-Git-&-GitHub-(GUI-Option)#part-2-fork-and-clone-the-team-repository)
 - [ ] [Part 3: Edit and merge your work back to the team repository](https://github.com/cen4010-fa21-g17/Group-17-project/wiki/How-To-Set-Up-and-Use-Git-&-GitHub-(GUI-Option)#part-3-edit-commit-and-merge-your-changes-to-the-remote-repository)
 
->**Note:** _This how-to is based on the macOS version of GitHub Desktop. However, the steps are general enough to apply to the Windows version._
+> 📝 **Note:** _This how-to is based on the macOS version of GitHub Desktop. However, the steps are general enough to apply to the Windows version._
 
 ## Part 1: Download and install GitHub Desktop
 
@@ -21,7 +21,7 @@
 
 ![Configure Git](https://github.com/cen4010-fa21-g17/Group-17-project/blob/cd0524d5390d31cdd7225e0efb8abca8b2f641b0/github-deskto-howto/Screen%20Shot%202021-09-02%20at%206.52.34%20PM.png)
 
->**IMPORTANT:** At this point, you should have already added the team's GitHub organization ([cen4010-fa21-g17](https://github.com/cen4010-fa21-g17)) to your account.
+> 🧑‍💻 **IMPORTANT:** At this point, you should have already added the team's GitHub organization ([cen4010-fa21-g17](https://github.com/cen4010-fa21-g17)) to your account.
 
 3. Begin typing the course number in the text field as shown below. Select, **cen4010-fa21-g17/Group-17-project** and click **Clone cen4010-fa21-g17/Group-17-project**.
 
@@ -37,7 +37,7 @@ You should immediately see that there are no local changes and that you are on t
 
 This means you now have a clean copy on your computer (local) for you to track the changes (which are done in the background by Git) that you make to later on `commit` and `merge`.
 
-Now you will create a new branch. The purpose is to keep the main copy of the repository unaltered by any potential changes (usually unwanted changes to prevent adding bugs and broken code to the **main** or **Default Branch**). Once your changes are complete and tested for bugs, you will `merge` the secondary branch with **main**, which will be explained Part 3 of this how-to.
+Now you will create a new branch. The purpose is to keep the main copy of the repository unaltered by any potential changes (usually unwanted changes to prevent adding bugs and broken code to the **main** or **Default Branch**). Once your changes are complete and tested for bugs, you will `merge` the secondary branch with **main**, which will be explained in Part 3 of this how-to.
 
 5. Click on **Current Branch: main** tab, then click **New Branch**.
 
@@ -60,7 +60,7 @@ You should see an option to **Create Pull Request** where we will stop for now. 
 ![Create Pull Request](https://github.com/cen4010-fa21-g17/Group-17-project/blob/df615ba1fa469fed91bc58532c448f29bc2a37d0/github-deskto-howto/BA100483-1B90-48B0-A0CA-8A6FC9E153D1.png)
 
 
->**Note:** At this point, you can make the changes to the files in your **local** copy. You will not create a pull request until you have finalized all your changes. It is good practice that after editing several lines of code to `commit` the changes. The whole purpose of utilizing Git and GitHub together is to maintain version control of changes backward and forward in time. The more changes you make to several lines of code, the more commits you will want to make along the way. Commits are to software development projects as Command + Save (or Control + Save) is to a file.
+> 📝 **Note:** At this point, you can make the changes to the files in your **local** copy. You will not create a pull request until you have finalized all your changes. It is good practice that after editing several lines of code to `commit` the changes. The whole purpose of utilizing Git and GitHub together is to maintain version control of changes backward and forward in time. The more changes you make to several lines of code, the more commits you will want to make along the way. Commits are to software development projects as Command + Save (or Control + Save) is to a file.
 
 Notice in the image above that I can open a code editor by clicking **Open in Visual Studio Code**, in my case, for this demonstration because I set it as my default code editor. 
 
@@ -70,7 +70,7 @@ So you have two options:
 
 Both options give the same result.
 
->**Note:** We can make several commits for several changes over the course of writing code without having to `push` the commits right away to the **remote** repository. In fact, it is common practice. Just make sure that at the end of a long session of many commits to push them all before walking away from your computer, for example, as good practice. You want to get in the habit of maintaining the redundancy of the code. Another way to state this is to keep the local and remote repositories "even" with each other.
+> 📝 **Note:** We can make several commits for several changes over the course of writing code without having to `push` the commits right away to the **remote** repository. In fact, it is common practice. Just make sure that at the end of a long session of many commits to push them all before walking away from your computer, for example, as good practice. You want to get in the habit of maintaining the redundancy of the code. Another way to state this is to keep the local and remote repositories "even" with each other.
 
 ## Part 3: Edit, commit, and merge your changes to the remote repository
 
@@ -99,7 +99,7 @@ You should have two files in the _team_ folder: one in your name and the origina
 
 I added comments within the template that synchronizes with the next set of steps.
 
->**Note:** As you edit the file, do not worry about trying to render it in a browser. Due to its location in the _team_ folder, it will not render properly. You will learn how to make changes and see their rendered results at the end of the next how-to.
+> 📝 **Note:** As you edit the file, do not worry about trying to render it in a browser. Due to its location in the _team_ folder, it will not render properly. You will learn how to make changes and see their rendered results at the end of the next how-to.
 
 ![Opened 'member-index-template.html' file](https://github.com/cen4010-fa21-g17/Group-17-project/blob/391b110cb87f5667cf1571f4d02b7c9182c70fec/github-deskto-howto/Screen%20Shot%202021-09-03%20at%209.16.39%20PM.png)
 
@@ -164,7 +164,7 @@ By clicking on the file listed in the left pane, all of the recorded changes wil
 10a. You can add a note of changes in the bottom left text field shown in the image above.
 10b. Click the button that reads **Commit to [branch-name]** to commit the change.
 
->**IMPORTANT:** Committing does not mean the **local** copy was added to the **remote** repository. Also, note that until we push the commit(s) to the remote (also called the `origin`) the **local** and **remote** repositories on your temporary branch are considered "uneven." But this unevenness is handled by the next step. Finally, ever since we created the new branch we have been working on that branch. What we do next "pushes" (that is, copies) the changes to the **remote** side of the temporary branch--NOT the **main**. Changes to the **main** will not occur until we fulfill the `merge` operation in the next block of instructions.
+> 🧑‍💻 **IMPORTANT:** Committing does not mean the **local** copy was added to the **remote** repository. Also, note that until we push the commit(s) to the remote (also called the `origin`) the **local** and **remote** repositories on your temporary branch are considered "uneven." But this unevenness is handled by the next step. Finally, ever since we created the new branch we have been working on that branch. What we do next "pushes" (that is, copies) the changes to the **remote** side of the temporary branch--NOT the **main**. Changes to the **main** will not occur until we fulfill the `merge` operation in the next block of instructions.
 
 You should see a screen that looks like the image below.
 
@@ -180,7 +180,7 @@ Now you should see an option appear that reads **Create Pull Request** as shown 
 
 ![Create pull request in browser on github.com](https://github.com/cen4010-fa21-g17/Group-17-project/blob/391b110cb87f5667cf1571f4d02b7c9182c70fec/github-deskto-howto/125332B2-523C-4D2C-A483-412582B5CAFE_1_105_c.jpeg)
 
->**Note:** **Create Pull Request** in a professional setting is where the engineer (you, the junior engineer) and the team lead (sometimes called the "Tech Lead", senior engineer) will review the changes made to the code long before merging it with the **main** branch. It is normally a prolonged process! In our case, we will simply move forward from here with the review aspect as a hypothetical for now.
+> 📝 **Note:** **Create Pull Request** in a professional setting is where the engineer (you, the junior engineer) and the team lead (sometimes called the "Tech Lead", senior engineer) will review the changes made to the code long before merging it with the **main** branch. It is normally a prolonged process! In our case, we will simply move forward from here with the review aspect as a hypothetical for now.
 
 12. In the browser, go ahead and click the green button, **Create Pull Request**. If successful, the option to `merge` the pull request will appear.
 
@@ -194,13 +194,13 @@ Now you should see an option appear that reads **Create Pull Request** as shown 
 
 13. Finally, in a purple outlined box it read "Pull request successfully merged and closed." Go ahead and delete the branch by clicking **Delete branch**.
 
->**Note: The temporary branch that you created will be deleted in Step 13.
+> 📝 **Note:** The temporary branch that you created will be deleted in Step 13.
 
 ![Delete branch](https://github.com/cen4010-fa21-g17/Group-17-project/blob/391b110cb87f5667cf1571f4d02b7c9182c70fec/github-deskto-howto/08BDA44C-D49C-42DF-9AD6-60636269F920_1_105_c.jpeg)
 
-14. Remain in the browser for github.com. Click on the GitHub tab "< > Code". Above the list of files, you will see that there is only one branch again. Furthermore, if you click on the folder named _team_, you should see your added file. 
+14. Remain in the browser for github.com. Click on the far-left tab: **Code**, which will take you to the files we just updated. Above the list of files, you will see that there is only one branch again; the **main** branch. Furthermore, if you click on the folder named _team_, you should see your added file. 
 
-You've completed this how-to.
+You've completed this how-to! 😎  
 ***
 
 **In the next how-to we will...**
