@@ -25,7 +25,7 @@
 **IMPORTANT:** At this point, you should have already added the team's GitHub organization ([cen4010-fa21-g17](https://github.com/cen4010-fa21-g17)) to your account.
 ***
 
-3. Begin typing the course number in the text field as shown below. Select, **cen4010-fa21-g17/Grou-17-project** and click **Clone cen4010-fa21-g17/Grou-17-project**.
+3. Begin typing the course number in the text field as shown below. Select, **cen4010-fa21-g17/Group-17-project** and click **Clone cen4010-fa21-g17/Group-17-project**.
 
 ![Clone cen4010-fa21-g17/Grou-17-project](https://github.com/cen4010-fa21-g17/Group-17-project/blob/cd0524d5390d31cdd7225e0efb8abca8b2f641b0/github-deskto-howto/Screen%20Shot%202021-09-02%20at%206.53.38%20PM.png)
 
@@ -33,7 +33,11 @@
 
 ![Clone](https://github.com/cen4010-fa21-g17/Group-17-project/blob/cd0524d5390d31cdd7225e0efb8abca8b2f641b0/github-deskto-howto/Screen%20Shot%202021-09-02%20at%206.58.19%20PM.png)
 
-You should immediately see that there are no local changes. This means you now have a clean copy on your computer (local) for you to track the changes (which are done in the background by Git) that you make to `commit` and `push` later on.
+You should immediately see that there are no local changes. 
+
+![No local changes on main branch](https://github.com/cen4010-fa21-g17/Group-17-project/blob/391b110cb87f5667cf1571f4d02b7c9182c70fec/github-deskto-howto/Screen%20Shot%202021-09-02%20at%206.59.18%20PM.png)
+
+This means you now have a clean copy on your computer (local) for you to track the changes (which are done in the background by Git) that you make to `commit` and `push` later on.
 
 Now you will create a new Branch. The purpose is to keep the main copy of the repository unaltered by any potential changes (usually unwanted changes to prevent adding bugs and broken code to the **main** or **Default Branch**). Once your changes are complete and tested for bugs, you will `merge` the secondary branch with **main**.
 
