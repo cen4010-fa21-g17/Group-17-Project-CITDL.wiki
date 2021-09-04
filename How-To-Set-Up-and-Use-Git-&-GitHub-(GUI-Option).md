@@ -64,7 +64,7 @@ Note: We can make several commits for several changes over the course of writing
 
 ## Part 3: Edit, commit, and merge your changes to the remote repository
 
-#### Steps Summary:
+### Critical Summary:
 * Edit a file in the **local** folder (directory).
 * Commit the change(s).
 * Merge the commit(s) to the **main** branch.
@@ -72,9 +72,78 @@ Note: We can make several commits for several changes over the course of writing
 
 1. Open a code editor and navigate to the folder containing the **local** repository. (Or you can click the button within GitHub Desktop that begins with **Open in...**, if the option is available for you to launch your preferred code editor on your computer. If so, by clicking it, your editor will load the repository for you to edit right away.)
 
-2. 
+2. Expand the _team_ folder where you will see the _member-index-template.html_ file.
 
+![Expanded 'team' Folder]()
 
+This is the file that you will edit in place, commit, and merge to the team repository.
+
+2a. Before making any changes inside the template, duplicate the file within your editor and rename it with your full name in this format: _first-last_. *Save* the change. You should have two files in the _team_ folder: one in your name and the original template.
+
+3. Open your renamed file in the editor.
+
+I added comments within the template that synchronizes with the next set of steps.
+
+***
+Note: As you edit the file, do not worry about trying to render it in a browser. Due to its location in the _team_ folder, it will not render it and make changes at the end of the next how-to.
+***
+
+![Opened 'member-index-template.html' file]()
+
+All of the places that you need to customize are placed between comments that read like the following general example.
+
+```html
+ <!--EDIT ONLY BELOW THIS COMMENT **************************************************-->
+  
+   This is content.         
+
+ <!--EDIT ONLY ABOVE THIS COMMENT **************************************************-->
+```
+
+4. Add a link to your portfolio or blog. (I strongly recommend a site other than your LAMP server site since we need to use it for this course.) If you don't have one, you can delete the entire portion of HTML code as shown in the code snippet below. Otherwise, go ahead and customize this portion in your editor.
+
+#### Before
+```html
+ <!-- STEP 4: EDIT ONLY BELOW THIS COMMENT **************************************************-->
+  
+   <a class="btn btn-primary btn-xl text-uppercase" href="https://mysitesheeesh.com">View My [Portfolio/Blog/or delete this code]</a>
+
+ <!--EDIT ONLY ABOVE THIS COMMENT ***********************************************************-->
+```
+
+#### After
+```html
+ <!-- STEP 4: EDIT ONLY BELOW THIS COMMENT **************************************************-->
+  
+   <a class="btn btn-primary btn-xl text-uppercase" href="https://iamdavidmoore.com">View My Portfolio</a>
+
+ <!--EDIT ONLY ABOVE THIS COMMENT ***********************************************************-->
+```
+
+5. Add your full name between the `<h4>` tags, then you only your first name between the `<h3>` tags. (Make sure to remove the brackets.)
+
+```html
+   <!--STEP 5: EDIT ONLY BELOW THIS COMMENT **************************************************-->
+      <!--COLUMN 1 (LEFT COLUMN)-->
+
+                  <img class="mx-auto rounded-circle" src="assets/img/team/5.jpg" alt="David Moore, Engineer" />
+                  <h4>[Full Name]</h4>
+                  <p class="text-muted">Engineer</p>
+              </div>
+              <div class="col-sm">
+              <h3 class="section-heading text-center">Meet [first name]</h3>
+                  <p class="">
+```
+
+6-7. Are self-explanatory. I left my bio in the template as an example with a note on how to utilize the break tag. I recommend only using it once to separate a maximum of two modes of thought. Or you can write a full column with no breaks at all.
+
+8. **Save** your changes to the template file in the editor.
+
+9. Notice the changes that should have appeared in GitHub Desktop as you were editing the file.
+
+![Changes in GitHub Desktop Appear]()
+
+10. To `commit` the changes, you can make a note of what 
 
 
 ***
