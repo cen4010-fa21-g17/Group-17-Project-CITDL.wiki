@@ -88,7 +88,7 @@ This is the file that you will edit in place, commit, and merge to the team repo
 I added comments within the template that synchronizes with the next set of steps.
 
 ***
-Note: As you edit the file, do not worry about trying to render it in a browser. Due to its location in the _team_ folder, it will not render it and make changes at the end of the next how-to.
+Note: As you edit the file, do not worry about trying to render it in a browser. Due to its location in the _team_ folder, it will not render properly. You will learn how to make changes and see their rendered results at the end of the next how-to.
 ***
 
 ![Opened 'member-index-template.html' file](https://github.com/cen4010-fa21-g17/Group-17-project/blob/391b110cb87f5667cf1571f4d02b7c9182c70fec/github-deskto-howto/Screen%20Shot%202021-09-03%20at%209.16.39%20PM.png)
@@ -156,7 +156,7 @@ By clicking on the file listed in the left pane, all of the recorded changes wil
 10b. Click the button that reads **Commit to [branch-name]** to commit the change.
 
 ***
-IMPORTANT: Committing does not mean the **local** copy was added to the **remote** repository. Also, note that until we push the commit(s) to the remote (also called the `origin`) the **local* and **remote** repositories on your temporary branch are considered "uneven." But this unevenness is handled by the next step. Finally, ever since we created the new branch we have been working on that branch. What we do next "pushes" (that is, copies) the changes to the **remote** side of the temporary branch--NOT the main. Changes to the main will not occur until we fulfill the `merge` operation that follows.
+IMPORTANT: Committing does not mean the **local** copy was added to the **remote** repository. Also, note that until we push the commit(s) to the remote (also called the `origin`) the **local** and **remote** repositories on your temporary branch are considered "uneven." But this unevenness is handled by the next step. Finally, ever since we created the new branch we have been working on that branch. What we do next "pushes" (that is, copies) the changes to the **remote** side of the temporary branch--NOT the main. Changes to the main will not occur until we fulfill the `merge` operation that follows.
 ***
 
 You should see a screen that looks like the image below.
@@ -173,7 +173,7 @@ Now you should see an option appear that reads **Create Pull Request** as shown 
 
 ![Create pull request in browser on github.com](https://github.com/cen4010-fa21-g17/Group-17-project/blob/391b110cb87f5667cf1571f4d02b7c9182c70fec/github-deskto-howto/125332B2-523C-4D2C-A483-412582B5CAFE_1_105_c.jpeg)
 
-**Create Pull Request** in a professional setting is where the engineer (you, the junior engineer) and the team lead (sometimes called the "Tech Lead", senior engineer) will review the changes made to the code long before merging it with the **main** branch. It is normally a prolonged process! In our case, we will simply move forward from here with review as a hypothetical for now.
+**Create Pull Request** in a professional setting is where the engineer (you, the junior engineer) and the team lead (sometimes called the "Tech Lead", senior engineer) will review the changes made to the code long before merging it with the **main** branch. It is normally a prolonged process! In our case, we will simply move forward from here with the review aspect as a hypothetical for now.
 ***
 
 12. In the browser, go ahead and click the green button, **Create Pull Request**, and should see a successful option to `merge` the pull request. 
@@ -190,7 +190,7 @@ Now you should see an option appear that reads **Create Pull Request** as shown 
 
 ![Delete branch](https://github.com/cen4010-fa21-g17/Group-17-project/blob/391b110cb87f5667cf1571f4d02b7c9182c70fec/github-deskto-howto/08BDA44C-D49C-42DF-9AD6-60636269F920_1_105_c.jpeg)
 
-14. Remain in the browser for github.com. Click on the GitHub tab "< > Code". Above the list of files that there is only one branch again. And if you click on the team folder, you should see your added file. 
+14. Remain in the browser for github.com. Click on the GitHub tab "< > Code". Above the list of files, you will that there is only one branch again. And if you click on the folder named _team_, you should see your added file. 
 
 You've completed this how-to.
 
