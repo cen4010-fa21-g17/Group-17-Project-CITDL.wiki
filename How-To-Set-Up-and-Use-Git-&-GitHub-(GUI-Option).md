@@ -176,7 +176,11 @@ Now you should see an option appear that reads **Create Pull Request** as shown 
 
 ![Merge pull request]()
 
+12. Finally, in a purple outlined box it should say "Pull request successfully merged and closed." Go ahead and delete the branch by clicking **Delete branch**.
 
+13. Remain in the browser for github.com. Click on the GitHub tab "< > Code". You should see above the list of files that there is only one branch again. And if you click on the team folder, you should see your added file. 
+
+You've completed this how-to.
 
 ***
 ### Next: [How To Upload My Page To My FAU LAMP Account](https://github.com/cen4010-fa21-g17/Group-17-project/wiki/How-To-Upload-My-Page-To-My-FAU-LAMP-Account)
