@@ -1,17 +1,17 @@
 ## Overview
 **We will do the following:**
 - [ ] [Part 1: Download and install the GitHub (GUI Application)](https://github.com/cen4010-fa21-g17/Group-17-project/wiki/How-To-Set-Up-and-Use-Git-&-GitHub-(GUI-Option)#part-1-download-and-install-github-desktop)
-- [ ] [Part 2: Fork and clone the team website repository to your repository](https://github.com/cen4010-fa21-g17/Group-17-project/wiki/How-To-Set-Up-and-Use-Git-&-GitHub-(GUI-Option)#part-2-fork-and-clone-the-team-repository)
-- [ ] [Part 3: Edit and merge your work back to the team repository](https://github.com/cen4010-fa21-g17/Group-17-project/wiki/How-To-Set-Up-and-Use-Git-&-GitHub-(GUI-Option)#part-3-edit-commit-and-merge-your-changes-to-the-remote-repository)
+- [ ] [Part 2: Clone the team website repository to your repository](https://github.com/cen4010-fa21-g17/Group-17-project/wiki/How-To-Set-Up-and-Use-Git-&-GitHub-(GUI-Option)#part-2-fork-and-clone-the-team-repository)
+- [ ] [Part 3: Edit, commit, and merge your changes to the remote repository](https://github.com/cen4010-fa21-g17/Group-17-project/wiki/How-To-Set-Up-and-Use-Git-&-GitHub-(GUI-Option)#part-3-edit-commit-and-merge-your-changes-to-the-remote-repository)
 
 > 📝 **Note:** _This how-to is based on the macOS version of GitHub Desktop. However, the steps are general enough to apply to the Windows version._
 
-## Part 1: Download and install GitHub Desktop
+## Part 1: Download and install the GitHub (GUI Application)
 
 1. Download the desktop application from [desktop.github.com](https://desktop.github.com/)
 2. Install it. (If you run into trouble, refer to [GitHub Docs - Installing and authenticating](https://docs.github.com/en/desktop/installing-and-configuring-github-desktop/overview/getting-started-with-github-desktop#part-1-installing-and-authenticating)). Follow the program's instructions.
 
-## Part 2: Fork and clone the team repository
+## Part 2: Clone the team website repository to your repository
 
 1. Sign in to GitHub through GitHub Desktop.
 
