@@ -195,7 +195,7 @@ Now you should see an option appear that reads **Create Pull Request** as shown 
 
 ![Confirm merge](https://github.com/cen4010-fa21-g17/Group-17-project/blob/391b110cb87f5667cf1571f4d02b7c9182c70fec/github-deskto-howto/E74E691D-9943-43D3-8CB5-FB76A592F008_1_105_c.jpeg)
 
-13. Finally, in a purple outlined box it read "Pull request successfully merged and closed." Go ahead and delete the branch by clicking **Delete branch**.
+13. Finally, in a purple outlined box it reads "Pull request successfully merged and closed." Go ahead and delete the branch by clicking **Delete branch**.
 
 > 📝 **Note:** The temporary branch that you created will be deleted in Step 13.
 
