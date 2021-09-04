@@ -135,7 +135,7 @@ All of the places that you need to customize are placed between comments that re
 
 5. Add your full name between the `<h4>` tags, then you only your first name between the `<h3>` tags. (Make sure to remove the brackets.) 
 
-> 🎯 **Update** [4 SEP 2021 12:06 AM]: Modify the `alt="David Moore, Engineer"` to `alt="[full name], Engineer"`. 
+> 🎯 **Update** [4 SEP 2021 12:06 AM]: Modify the `alt="David Moore, Engineer"` to `alt="[your first last name], Engineer"`. 
 
 ```html
    <!--STEP 5: EDIT ONLY BELOW THIS COMMENT **************************************************-->
