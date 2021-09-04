@@ -75,9 +75,9 @@ Both options give the same result.
 ## Part 3: Edit, commit, and merge your changes to the remote repository
 
 ### Critical Summary:
-* [Edit a file in the **local** folder (directory)](https://github.com/cen4010-fa21-g17/Group-17-project/wiki/How-To-Set-Up-and-Use-Git-&-GitHub-(GUI-Option)#edit-a-file-in-the-local-folder-directory)
-* [Commit the change(s)](https://github.com/cen4010-fa21-g17/Group-17-project/wiki/How-To-Set-Up-and-Use-Git-&-GitHub-(GUI-Option)#commit-the-changes)
-* [Merge the commit(s) to the **main** branch](https://github.com/cen4010-fa21-g17/Group-17-project/wiki/How-To-Set-Up-and-Use-Git-&-GitHub-(GUI-Option)#merge-the-commits-to-the-main-branch)
+* [Edit a file in the **local** folder (directory)](https://github.com/cen4010-fa21-g17/Group-17-project/wiki/How-To-Set-Up-and-Use-Git-&-GitHub-(GUI-Option)-%F0%9F%A4%94#edit-a-file-in-the-local-folder-directory)
+* [Commit the change(s)](https://github.com/cen4010-fa21-g17/Group-17-project/wiki/How-To-Set-Up-and-Use-Git-&-GitHub-(GUI-Option)-%F0%9F%A4%94#commit-the-changes)
+* [Merge the commit(s) to the **main** branch](https://github.com/cen4010-fa21-g17/Group-17-project/wiki/How-To-Set-Up-and-Use-Git-&-GitHub-(GUI-Option)-%F0%9F%A4%94#merge-the-commits-to-the-main-branch)
 ***
 
 #### Edit a file in the **local** folder (directory)
