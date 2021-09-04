@@ -140,7 +140,7 @@ All of the places that you need to customize are placed between comments that re
 
 Steps 6 & 7 are self-explanatory. I left my bio in the template as an example with a note on how to utilize the break tag. (I recommend only using it once to separate a maximum of two modes of thought. Or you can write a full column with no breaks at all.)
 
-8. **Save** your changes to the template file in the editor.
+8. **Save** your changes to the template file in the editor. And you can quit/close the editor.
 
 9. Next, you will notice that the changes should have appeared in GitHub Desktop as you were editing the file.
 
@@ -161,7 +161,21 @@ IMPORTANT: Committing does not mean the **local** copy was added to the **remote
 
 You should see a screen that looks like the image below.
 
+![Push Origin Option]()
+
 #### Merge the commit(s) to the **main** branch
+
+Now you should see an option appear that reads **Create Pull Request** as shown below. Click it and a browser window will open to the remote repository.
+
+![Create pull request in browser on github.com]()
+
+**Create Pull Request** in a professional setting is where the engineer (you, the junior engineer) and the team lead (sometimes called the "Tech Lead", senior engineer) will review the changes made to the code long before merging it with the **main** branch. It is normally a prolonged process! In our case, we will simply move forward from here with review as a hypothetical for now.
+***
+
+11. In the browser, go ahead and click the green button, **Create Pull Request**. You should see a successful option to `merge` the pull request. Click **Merge pull request**, confirm the email you want to associate with the merge, and click **Confirm merge**.
+
+![Merge pull request]()
+
 
 
 ***
