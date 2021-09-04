@@ -167,7 +167,7 @@ By clicking on the file listed in the left pane, all of the recorded changes wil
 
 > 🧑‍💻 **IMPORTANT:** Committing does not mean the **local** copy was added to the **remote** repository. Also, note that until we push the commit(s) to the remote (also called the `origin`) the **local** and **remote** repositories on your temporary branch are considered "uneven." But this unevenness is handled by the next step. Finally, ever since we created the new branch we have been working on that branch. What we do next "pushes" (that is, copies) the changes to the **remote** side of the temporary branch--NOT the **main**. Changes to the **main** will not occur until we fulfill the `merge` operation in the next block of instructions.
 
-11. Click **Push origin**. (Optional: If you go to GitHub in your browser to view the branch you created, you now see the changed files in the `origin`.
+11. Click **Push origin**. (Optional: If you go to GitHub in your browser to view the branch you created, you now see the changed files in the `origin`.)
 
 ![Push Origin Option](https://github.com/cen4010-fa21-g17/Group-17-project/blob/391b110cb87f5667cf1571f4d02b7c9182c70fec/github-deskto-howto/BEAD8EB7-6E7D-4297-9683-E0A7958E6BC9.png)
 
