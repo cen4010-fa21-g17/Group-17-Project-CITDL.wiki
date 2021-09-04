@@ -39,13 +39,15 @@ You should immediately see that there are no local changes and that you are on t
 
 This means you now have a clean copy on your computer (local) for you to track the changes (which are done in the background by Git) that you make to later on `commit` and `merge`.
 
-Now you will create a new Branch. The purpose is to keep the main copy of the repository unaltered by any potential changes (usually unwanted changes to prevent adding bugs and broken code to the **main** or **Default Branch**). Once your changes are complete and tested for bugs, you will `merge` the secondary branch with **main**.
+Now you will create a new branch. The purpose is to keep the main copy of the repository unaltered by any potential changes (usually unwanted changes to prevent adding bugs and broken code to the **main** or **Default Branch**). Once your changes are complete and tested for bugs, you will `merge` the secondary branch with **main**, which will be explained Part 3 of this how-to.
 
 5. Click on **Current Branch: main** tab, then click **New Branch**.
 
 ![Create a New Branch](https://github.com/cen4010-fa21-g17/Group-17-project/blob/cd0524d5390d31cdd7225e0efb8abca8b2f641b0/github-deskto-howto/Screen%20Shot%202021-09-02%20at%206.59.55%20PM.png)
 
 6. Name the branch. (Example: 'update' or 'change-one' Use a hyphen `-` for a name with more than one word.)
+
+6a. Then click **Create Branch**.
 
 ![Create and name the new branch](https://github.com/cen4010-fa21-g17/Group-17-project/blob/7e7c87380c89171edb9f3a68236c9fd268d9b8d7/github-deskto-howto/9211EA25-F2A7-497A-81AE-C9784283E6CF.png)
 
