@@ -62,7 +62,7 @@ You should see an option to **Create Pull Request** where we will stop for now. 
 ![Create Pull Request](https://github.com/cen4010-fa21-g17/Group-17-project/blob/df615ba1fa469fed91bc58532c448f29bc2a37d0/github-deskto-howto/BA100483-1B90-48B0-A0CA-8A6FC9E153D1.png)
 
 ***
-Note: At this point, you can make the changes to the files in your **local** copy. You will not create a pull request until you have finalized all your changes. It is good practice that after editing several lines of code to `commit` the changes. The whole purpose of utilizing Git and GitHub together is to maintain version control of changes backward and forward in time. The more changes you make to several lines of code, the more commits you will want to make along the way. Commits are to software development projects as Command + Save (or Control + Save) is to a file.
+**Note:** At this point, you can make the changes to the files in your **local** copy. You will not create a pull request until you have finalized all your changes. It is good practice that after editing several lines of code to `commit` the changes. The whole purpose of utilizing Git and GitHub together is to maintain version control of changes backward and forward in time. The more changes you make to several lines of code, the more commits you will want to make along the way. Commits are to software development projects as Command + Save (or Control + Save) is to a file.
 ***
 
 Notice in the image above that I can open a code editor by clicking **Open in Visual Studio Code**, in my case, for this demonstration because I set it as my default code editor. 
@@ -74,7 +74,7 @@ So you have two options:
 Both options give the same result.
 
 ***
-Note: We can make several commits for several changes over the course of writing code without having to `push` the commits right away to the **remote** repository. In fact, it is common practice. Just make sure that at the end of a long session of many commits to push them all before walking away from your computer, for example, as good practice. You want to get in the habit of maintaining the redundancy of the code. Another way to state this is to keep the local and remote repositories "even" with each other.
+**Note:** We can make several commits for several changes over the course of writing code without having to `push` the commits right away to the **remote** repository. In fact, it is common practice. Just make sure that at the end of a long session of many commits to push them all before walking away from your computer, for example, as good practice. You want to get in the habit of maintaining the redundancy of the code. Another way to state this is to keep the local and remote repositories "even" with each other.
 ***
 
 ## Part 3: Edit, commit, and merge your changes to the remote repository
@@ -105,7 +105,7 @@ You should have two files in the _team_ folder: one in your name and the origina
 I added comments within the template that synchronizes with the next set of steps.
 
 ***
-Note: As you edit the file, do not worry about trying to render it in a browser. Due to its location in the _team_ folder, it will not render properly. You will learn how to make changes and see their rendered results at the end of the next how-to.
+**Note:** As you edit the file, do not worry about trying to render it in a browser. Due to its location in the _team_ folder, it will not render properly. You will learn how to make changes and see their rendered results at the end of the next how-to.
 ***
 
 ![Opened 'member-index-template.html' file](https://github.com/cen4010-fa21-g17/Group-17-project/blob/391b110cb87f5667cf1571f4d02b7c9182c70fec/github-deskto-howto/Screen%20Shot%202021-09-03%20at%209.16.39%20PM.png)
@@ -173,7 +173,7 @@ By clicking on the file listed in the left pane, all of the recorded changes wil
 10b. Click the button that reads **Commit to [branch-name]** to commit the change.
 
 ***
-IMPORTANT: Committing does not mean the **local** copy was added to the **remote** repository. Also, note that until we push the commit(s) to the remote (also called the `origin`) the **local** and **remote** repositories on your temporary branch are considered "uneven." But this unevenness is handled by the next step. Finally, ever since we created the new branch we have been working on that branch. What we do next "pushes" (that is, copies) the changes to the **remote** side of the temporary branch--NOT the main. Changes to the main will not occur until we fulfill the `merge` operation that follows.
+**IMPORTANT:** Committing does not mean the **local** copy was added to the **remote** repository. Also, note that until we push the commit(s) to the remote (also called the `origin`) the **local** and **remote** repositories on your temporary branch are considered "uneven." But this unevenness is handled by the next step. Finally, ever since we created the new branch we have been working on that branch. What we do next "pushes" (that is, copies) the changes to the **remote** side of the temporary branch--NOT the main. Changes to the main will not occur until we fulfill the `merge` operation that follows.
 ***
 
 You should see a screen that looks like the image below.
