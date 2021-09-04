@@ -77,7 +77,7 @@ Note: We can make several commits for several changes over the course of writing
 
 2. Expand the _team_ folder where you will see the _member-index-template.html_ file.
 
-![Expanded 'team' Folder]()
+![Expanded 'team' Folder](https://github.com/cen4010-fa21-g17/Group-17-project/blob/fb2fd0a06897331a745d9568924ef3ac91b01180/github-deskto-howto/E0AA0345-A282-479A-9E0E-BF715D721CAB_1_105_c.jpeg)
 
 This is the file that you will edit in place, commit, and merge to the team repository.
 
@@ -91,7 +91,7 @@ I added comments within the template that synchronizes with the next set of step
 Note: As you edit the file, do not worry about trying to render it in a browser. Due to its location in the _team_ folder, it will not render it and make changes at the end of the next how-to.
 ***
 
-![Opened 'member-index-template.html' file]()
+![Opened 'member-index-template.html' file](https://github.com/cen4010-fa21-g17/Group-17-project/blob/391b110cb87f5667cf1571f4d02b7c9182c70fec/github-deskto-howto/Screen%20Shot%202021-09-03%20at%209.16.39%20PM.png)
 
 All of the places that you need to customize are placed between comments that read like the following general example.
 
@@ -146,7 +146,7 @@ Steps 6 & 7 are self-explanatory. I left my bio in the template as an example wi
 
 By clicking on the file listed in the left pane, all of the recorded changes will appear in the right pane. You should see something like the following.
 
-![Changes in GitHub Desktop Appear]()
+![Changes in GitHub Desktop Appear](https://github.com/cen4010-fa21-g17/Group-17-project/blob/391b110cb87f5667cf1571f4d02b7c9182c70fec/github-deskto-howto/2DDD557A-D7DA-4C13-91C3-97F86CFC6F88.png)
 
 
 #### Commit the change(s)
@@ -161,24 +161,36 @@ IMPORTANT: Committing does not mean the **local** copy was added to the **remote
 
 You should see a screen that looks like the image below.
 
-![Push Origin Option]()
+![Push Origin Option](https://github.com/cen4010-fa21-g17/Group-17-project/blob/391b110cb87f5667cf1571f4d02b7c9182c70fec/github-deskto-howto/BEAD8EB7-6E7D-4297-9683-E0A7958E6BC9.png)
 
 #### Merge the commit(s) to the **main** branch
 
-Now you should see an option appear that reads **Create Pull Request** as shown below. Click it and a browser window will open to the remote repository.
+Now you should see an option appear that reads **Create Pull Request** as shown below. 
 
-![Create pull request in browser on github.com]()
+![Create pull request option in GitHub Desktop](https://github.com/cen4010-fa21-g17/Group-17-project/blob/391b110cb87f5667cf1571f4d02b7c9182c70fec/github-deskto-howto/B80C52E4-7072-4CA9-9F07-0568EEE18D2E.png)
+
+11. Click it and a browser window will open to the remote repository.
+
+![Create pull request in browser on github.com](https://github.com/cen4010-fa21-g17/Group-17-project/blob/391b110cb87f5667cf1571f4d02b7c9182c70fec/github-deskto-howto/125332B2-523C-4D2C-A483-412582B5CAFE_1_105_c.jpeg)
 
 **Create Pull Request** in a professional setting is where the engineer (you, the junior engineer) and the team lead (sometimes called the "Tech Lead", senior engineer) will review the changes made to the code long before merging it with the **main** branch. It is normally a prolonged process! In our case, we will simply move forward from here with review as a hypothetical for now.
 ***
 
-11. In the browser, go ahead and click the green button, **Create Pull Request**. You should see a successful option to `merge` the pull request. Click **Merge pull request**, confirm the email you want to associate with the merge, and click **Confirm merge**.
+12. In the browser, go ahead and click the green button, **Create Pull Request**, and should see a successful option to `merge` the pull request. 
 
-![Merge pull request]()
+12a. Click **Merge pull request**.
 
-12. Finally, in a purple outlined box it should say "Pull request successfully merged and closed." Go ahead and delete the branch by clicking **Delete branch**.
+![Merge pull request](https://github.com/cen4010-fa21-g17/Group-17-project/blob/391b110cb87f5667cf1571f4d02b7c9182c70fec/github-deskto-howto/E261E989-2996-4084-96FC-0C6B9427A25C_1_105_c.jpeg)
 
-13. Remain in the browser for github.com. Click on the GitHub tab "< > Code". You should see above the list of files that there is only one branch again. And if you click on the team folder, you should see your added file. 
+12b. Select the email you want to associate with the commit, and click **Confirm merge**.
+
+![Confirm merge](https://github.com/cen4010-fa21-g17/Group-17-project/blob/391b110cb87f5667cf1571f4d02b7c9182c70fec/github-deskto-howto/E74E691D-9943-43D3-8CB5-FB76A592F008_1_105_c.jpeg)
+
+13. Finally, in a purple outlined box it should say "Pull request successfully merged and closed." Go ahead and delete the branch by clicking **Delete branch**.
+
+![Delete branch](https://github.com/cen4010-fa21-g17/Group-17-project/blob/391b110cb87f5667cf1571f4d02b7c9182c70fec/github-deskto-howto/08BDA44C-D49C-42DF-9AD6-60636269F920_1_105_c.jpeg)
+
+14. Remain in the browser for github.com. Click on the GitHub tab "< > Code". Above the list of files that there is only one branch again. And if you click on the team folder, you should see your added file. 
 
 You've completed this how-to.
 
