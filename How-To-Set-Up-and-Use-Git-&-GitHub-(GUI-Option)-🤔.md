@@ -213,5 +213,5 @@ You've completed this how-to! 😎
 
 
 ***
-### Next: [How To Upload My Page To My FAU LAMP Account](https://github.com/cen4010-fa21-g17/Group-17-project/wiki/How-To-Upload-My-Page-To-My-FAU-LAMP-Account-%F0%9F%A4%94)
+**Next**: [How To Upload My Page To My FAU LAMP Account](https://github.com/cen4010-fa21-g17/Group-17-project/wiki/How-To-Upload-My-Page-To-My-FAU-LAMP-Account-%F0%9F%A4%94)
 ***
