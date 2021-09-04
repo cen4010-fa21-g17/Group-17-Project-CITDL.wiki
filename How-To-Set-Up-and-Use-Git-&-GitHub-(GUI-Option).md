@@ -103,7 +103,7 @@ All of the places that you need to customize are placed between comments that re
 
 4. Add a link to your portfolio or blog. (I strongly recommend a site other than your LAMP server site since we need to use it for this course.) If you don't have one, you can delete the entire portion of HTML code as shown in the code snippet below. Otherwise, go ahead and customize this portion in your editor.
 
-#### Before
+**After**
 ```html
  <!-- STEP 4: EDIT ONLY BELOW THIS COMMENT **************************************************-->
   
@@ -112,7 +112,7 @@ All of the places that you need to customize are placed between comments that re
  <!--EDIT ONLY ABOVE THIS COMMENT ***********************************************************-->
 ```
 
-#### After
+**After**
 ```html
  <!-- STEP 4: EDIT ONLY BELOW THIS COMMENT **************************************************-->
   
