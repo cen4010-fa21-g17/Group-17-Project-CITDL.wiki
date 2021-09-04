@@ -4,6 +4,8 @@
 - [ ] [Part 2: Fork and clone the team website repository to your repository](https://github.com/cen4010-fa21-g17/Group-17-project/wiki/How-To-Set-Up-and-Use-Git-&-GitHub-(GUI-Option)#part-2-fork-and-clone-the-team-repository)
 - [ ] [Part 3: Edit and merge your work back to the team repository](https://github.com/cen4010-fa21-g17/Group-17-project/wiki/How-To-Set-Up-and-Use-Git-&-GitHub-(GUI-Option)#part-3-edit-commit-and-merge-your-changes-to-the-remote-repository)
 
+**Note:** _This how-to is based on the macOS version of GitHub Desktop. However, the steps are general enough to apply to the Windows version._
+
 ## Part 1: Download and install GitHub Desktop
 
 1. Download the desktop application from [desktop.github.com](https://desktop.github.com/)
@@ -103,7 +105,7 @@ All of the places that you need to customize are placed between comments that re
 
 4. Add a link to your portfolio or blog. (I strongly recommend a site other than your LAMP server site since we need to use it for this course.) If you don't have one, you can delete the entire portion of HTML code as shown in the code snippet below. Otherwise, go ahead and customize this portion in your editor.
 
-**After**
+**Before**
 ```html
  <!-- STEP 4: EDIT ONLY BELOW THIS COMMENT **************************************************-->
   
@@ -148,7 +150,16 @@ By clicking on the file listed in the left pane, all of the recorded changes wil
 
 
 #### Commit the change(s)
-10. To `commit` the changes, you can make a note of what 
+10. Let's `commit` the changes.
+
+10a. You can add a note of changes in the bottom left text field shown in the image above.
+10b. Click the button that reads **Commit to [branch-name]** to commit the change.
+
+***
+IMPORTANT: Committing does not mean the **local** copy was added to the **remote** repository. Also, note that until we push the commit(s) to the remote (also called the `origin`) the **local* and **remote** repositories on your temporary branch are considered "uneven." But this unevenness is handled by the next step. Finally, ever since we created the new branch we have been working on that branch. What we do next "pushes" (that is, copies) the changes to the **remote** side of the temporary branch--NOT the main. Changes to the main will not occur until we fulfill the `merge` operation that follows.
+***
+
+You should see a screen that looks like the image below.
 
 #### Merge the commit(s) to the **main** branch
 
