@@ -65,11 +65,12 @@ Note: We can make several commits for several changes over the course of writing
 ## Part 3: Edit, commit, and merge your changes to the remote repository
 
 ### Critical Summary:
-* Edit a file in the **local** folder (directory).
-* Commit the change(s).
-* Merge the commit(s) to the **main** branch.
+* Edit a file in the **local** folder (directory)
+* Commit the change(s)
+* Merge the commit(s) to the **main** branch
 ***
 
+#### Edit a file in the **local** folder (directory)
 1. Open a code editor and navigate to the folder containing the **local** repository. (Or you can click the button within GitHub Desktop that begins with **Open in...**, if the option is available for you to launch your preferred code editor on your computer. If so, by clicking it, your editor will load the repository for you to edit right away.)
 
 2. Expand the _team_ folder where you will see the _member-index-template.html_ file.
@@ -135,15 +136,21 @@ All of the places that you need to customize are placed between comments that re
                   <p class="">
 ```
 
-6-7. Are self-explanatory. I left my bio in the template as an example with a note on how to utilize the break tag. I recommend only using it once to separate a maximum of two modes of thought. Or you can write a full column with no breaks at all.
+Steps 6 & 7 are self-explanatory. I left my bio in the template as an example with a note on how to utilize the break tag. (I recommend only using it once to separate a maximum of two modes of thought. Or you can write a full column with no breaks at all.)
 
 8. **Save** your changes to the template file in the editor.
 
-9. Notice the changes that should have appeared in GitHub Desktop as you were editing the file.
+9. Next, you will notice that the changes should have appeared in GitHub Desktop as you were editing the file.
+
+By clicking on the file listed in the left pane, all of the recorded changes will appear in the right pane. You should see something like the following.
 
 ![Changes in GitHub Desktop Appear]()
 
+
+#### Commit the change(s)
 10. To `commit` the changes, you can make a note of what 
+
+#### Merge the commit(s) to the **main** branch
 
 
 ***
