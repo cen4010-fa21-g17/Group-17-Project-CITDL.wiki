@@ -57,7 +57,7 @@ Because you have created a Branch for your **local** copy of the repository on y
 
 ![Publish the new branch](https://github.com/cen4010-fa21-g17/Group-17-project/blob/0aed50a9bff052194b6d83b0e200df9aae6776b5/github-deskto-howto/B4EDBB74-99A8-4537-9A31-1ACDA486DB09.png)
 
-You should see an option to **Create Pull Request**. 
+You should see an option to **Create Pull Request** where we will stop for now. We will come back to this later in Part 3. 
 
 ![Create Pull Request](https://github.com/cen4010-fa21-g17/Group-17-project/blob/df615ba1fa469fed91bc58532c448f29bc2a37d0/github-deskto-howto/BA100483-1B90-48B0-A0CA-8A6FC9E153D1.png)
 
