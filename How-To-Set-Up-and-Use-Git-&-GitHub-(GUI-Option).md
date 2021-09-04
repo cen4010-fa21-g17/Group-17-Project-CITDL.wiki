@@ -164,7 +164,7 @@ By clicking on the file listed in the left pane, all of the recorded changes wil
 10a. You can add a note of changes in the bottom left text field shown in the image above.
 10b. Click the button that reads **Commit to [branch-name]** to commit the change.
 
->**IMPORTANT:** Committing does not mean the **local** copy was added to the **remote** repository. Also, note that until we push the commit(s) to the remote (also called the `origin`) the **local** and **remote** repositories on your temporary branch are considered "uneven." But this unevenness is handled by the next step. Finally, ever since we created the new branch we have been working on that branch. What we do next "pushes" (that is, copies) the changes to the **remote** side of the temporary branch--NOT the main. Changes to the main will not occur until we fulfill the `merge` operation that follows.
+>**IMPORTANT:** Committing does not mean the **local** copy was added to the **remote** repository. Also, note that until we push the commit(s) to the remote (also called the `origin`) the **local** and **remote** repositories on your temporary branch are considered "uneven." But this unevenness is handled by the next step. Finally, ever since we created the new branch we have been working on that branch. What we do next "pushes" (that is, copies) the changes to the **remote** side of the temporary branch--NOT the **main**. Changes to the **main** will not occur until we fulfill the `merge` operation in the next block of instructions.
 
 You should see a screen that looks like the image below.
 
