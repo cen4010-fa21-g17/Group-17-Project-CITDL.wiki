@@ -182,7 +182,7 @@ Now you should see an option appear that reads **Create Pull Request** as shown 
 
 >**Note:** **Create Pull Request** in a professional setting is where the engineer (you, the junior engineer) and the team lead (sometimes called the "Tech Lead", senior engineer) will review the changes made to the code long before merging it with the **main** branch. It is normally a prolonged process! In our case, we will simply move forward from here with the review aspect as a hypothetical for now.
 
-12. In the browser, go ahead and click the green button, **Create Pull Request**, and should see a successful option to `merge` the pull request. 
+12. In the browser, go ahead and click the green button, **Create Pull Request**. If successful, the option to `merge` the pull request will appear.
 
 12a. Click **Merge pull request**.
 
@@ -192,13 +192,22 @@ Now you should see an option appear that reads **Create Pull Request** as shown 
 
 ![Confirm merge](https://github.com/cen4010-fa21-g17/Group-17-project/blob/391b110cb87f5667cf1571f4d02b7c9182c70fec/github-deskto-howto/E74E691D-9943-43D3-8CB5-FB76A592F008_1_105_c.jpeg)
 
-13. Finally, in a purple outlined box it should say "Pull request successfully merged and closed." Go ahead and delete the branch by clicking **Delete branch**.
+13. Finally, in a purple outlined box it read "Pull request successfully merged and closed." Go ahead and delete the branch by clicking **Delete branch**.
+
+>**Note: The temporary branch that you created will be deleted in Step 13.
 
 ![Delete branch](https://github.com/cen4010-fa21-g17/Group-17-project/blob/391b110cb87f5667cf1571f4d02b7c9182c70fec/github-deskto-howto/08BDA44C-D49C-42DF-9AD6-60636269F920_1_105_c.jpeg)
 
-14. Remain in the browser for github.com. Click on the GitHub tab "< > Code". Above the list of files, you will that there is only one branch again. And if you click on the folder named _team_, you should see your added file. 
+14. Remain in the browser for github.com. Click on the GitHub tab "< > Code". Above the list of files, you will see that there is only one branch again. Furthermore, if you click on the folder named _team_, you should see your added file. 
 
 You've completed this how-to.
+***
+
+In the next how-to we will...
+*Copy your now edited local copy to the **root** of your FAU LAMP server account using the FTP protocol program called _WinSCP_
+*Modify the file structure of the uploaded files to ensure proper page rendering
+*Update the links in your page's source code to ensure seamless navigation between your page and the team web page.
+
 
 ***
 ### Next: [How To Upload My Page To My FAU LAMP Account](https://github.com/cen4010-fa21-g17/Group-17-project/wiki/How-To-Upload-My-Page-To-My-FAU-LAMP-Account)
