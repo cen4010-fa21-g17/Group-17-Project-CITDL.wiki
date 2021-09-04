@@ -35,7 +35,7 @@ You should immediately see that there are no local changes and that you are on t
 
 ![No local changes on main branch](https://github.com/cen4010-fa21-g17/Group-17-project/blob/391b110cb87f5667cf1571f4d02b7c9182c70fec/github-deskto-howto/Screen%20Shot%202021-09-02%20at%206.59.18%20PM.png)
 
-This means you now have a clean copy on your computer (local) for you to track the changes (which are done in the background by Git) that you make to later on `commit` and `merge`.
+This means you now have a clean copy on your computer (local) for you to track the changes. Later on, you will `commit` and `merge` the changes.
 
 Now you will create a new branch. The purpose is to keep the main copy of the repository unaltered by any potential changes (usually unwanted changes to prevent adding bugs and broken code to the **main** or **Default Branch**). Once your changes are complete and tested for bugs, you will `merge` the secondary branch with **main**, which will be explained in Part 3 of this how-to.
 
