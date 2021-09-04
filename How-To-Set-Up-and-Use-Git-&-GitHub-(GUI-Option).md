@@ -61,12 +61,20 @@ You should see an option to **Create Pull Request** where we will stop for now. 
 
 ![Create Pull Request](https://github.com/cen4010-fa21-g17/Group-17-project/blob/df615ba1fa469fed91bc58532c448f29bc2a37d0/github-deskto-howto/BA100483-1B90-48B0-A0CA-8A6FC9E153D1.png)
 
-At this point, you can make the changes to the files in your **local** copy. You will not create a pull request until you have finalized all your changes. It is good practice that after editing several lines of code to `commit` the changes. The whole purpose of utilizing Git and GitHub together is to maintain version control of changes backward and forward in time. The more changes you make to several lines of code, the more commits you will want to make along the way. Commits are to software development projects as Command + Save (or Control + Save) is to a file.
+***
+Note: At this point, you can make the changes to the files in your **local** copy. You will not create a pull request until you have finalized all your changes. It is good practice that after editing several lines of code to `commit` the changes. The whole purpose of utilizing Git and GitHub together is to maintain version control of changes backward and forward in time. The more changes you make to several lines of code, the more commits you will want to make along the way. Commits are to software development projects as Command + Save (or Control + Save) is to a file.
+***
 
-Notice in the image above that I can open a code editor by clicking **Open in Visual Studio Code** in my case for this demonstration. However, you can use whatever default editor shows up in GitHub Desktop on your computer or you can bypass it altogether by opening an editor and navigating to the folder (directory) on your computer that contains the local repository. Either achieves the same result.
+Notice in the image above that I can open a code editor by clicking **Open in Visual Studio Code**, in my case, for this demonstration because I set it as my default code editor. 
+
+So you have two options:
+* You can click the button provided to use whatever default editor shows up in GitHub Desktop on your computer. 
+* Or, you can bypass it altogether by opening an editor and navigating to the folder (directory) that contains the **local** repository. 
+
+Both options give the same result.
 
 ***
-Note: We can make several commits for several changes over the course of writing code without having to push the commits right away to the **remote** repository. In fact, it is common practice. Just make sure that at the end of a long session of many commits to push them all before walking away from your computer for the sake of good practice; that is, to maintain redundancy of the code. Another way to state this is to keep the local and remote repositories "even" with each other.
+Note: We can make several commits for several changes over the course of writing code without having to `push` the commits right away to the **remote** repository. In fact, it is common practice. Just make sure that at the end of a long session of many commits to push them all before walking away from your computer, for example, as good practice. You want to get in the habit of maintaining the redundancy of the code. Another way to state this is to keep the local and remote repositories "even" with each other.
 ***
 
 ## Part 3: Edit, commit, and merge your changes to the remote repository
