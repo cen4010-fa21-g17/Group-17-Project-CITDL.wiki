@@ -19,35 +19,33 @@ We will do the following:
 
 ![WinSCP opened](https://github.com/cen4010-fa21-g17/Group-17-project/blob/10017f09b9750bd988a0886ceb9373bbb4658432/lamp-upload-howto/2-input-individual-login-info.png)
 
-Set _WinSCP_ aside for a moment.
-
 3. Set _WinSCP_ aside for a moment. Go to the team GitHub repository. Click the green **Code** button drop-down and click **Download ZIP**.
 
 ![Download team repo zip file](https://github.com/cen4010-fa21-g17/Group-17-project/blob/10017f09b9750bd988a0886ceb9373bbb4658432/lamp-upload-howto/3-download-team-repo-zip-file.png)
 
 4. a) Unzip it and b) drag the folder within it to the desktop. c) Open it and then open the _team_ folder where you added your modified `.html` member profile.
 
-5. Drag and drop your file one directory back, which is the _Group-17-project-main_ folder. I will refer to this aforementioned folder hereon _root_.
+5. Drag and drop your file one directory back, which is the _Group-17-project-main_ folder. I will refer to this folder hereon as _root_.
 
-6. In the _root_, is the `index.html` file. Rename it _team-index_ without adding the file extension `.html`. The Windows file system handles it automatically.
+6. In the _root_, is the `index.html` file. Rename it _team-index_ without adding the file extension `.html`. (The Windows file system handles it automatically.) The purpose is to prevent the team page from loading on your server. We put your profile page in its place.
 
-Your _root_  (aka _Group-17-project-main_) should look like in the image below. (Don't worry about the casing of your name. We're about to rename it.)
+Your _root_  (aka _Group-17-project-main_)file contents should look like the image below. (Don't worry about the casing of your name. We're about to rename it.)
 
 ![Fully restructured root folder](https://github.com/cen4010-fa21-g17/Group-17-project/blob/10017f09b9750bd988a0886ceb9373bbb4658432/lamp-upload-howto/4-restructured-root-folder.png)
 
-7. Finally, rename your profile as _index_. Hereon, we'll refer to your profile as _index_.
+7. Finally, rename your profile as _index_.
 
 - [x] Part 1: Download the team repository and modify the file structure.
 
 ## Part 2: Update the links in your profile source code for seamless web navigation.
 
-1. Right-click on the _index_ file and open it with the **Brackets** as shown in the image below. (If, for some reason, the program doesn't show up for you as a default, search for it manually to open the file.)
+1. Right-click on your file now named _index_ and open it with the editor **Brackets** as shown in the image below. (If, for some reason, the program doesn't show up for you as a default, search for it manually to open the file.)
 
 ![Open index file](https://github.com/cen4010-fa21-g17/Group-17-project/blob/10017f09b9750bd988a0886ceb9373bbb4658432/lamp-upload-howto/5-open-index-file-to-edit.png)
 
-2. Look for lines 21-25 between the comments `<!--Navigation-->` `<!--Masthead-->`.
+2. Look for lines 21-35 between the comments `<!--Navigation-->` and `<!--Masthead-->`.
 
-3. Copy the code snippet below and replace lines 21-25 with it. It will connect our individual profile pages with the team's main web page.
+3. Copy the code snippet below and replace lines 21-35 with the snippet. It will connect our individual profile pages with the team's main web page.
 
 ```html
 <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
@@ -67,7 +65,7 @@ Your _root_  (aka _Group-17-project-main_) should look like in the image below. 
 </nav>
 ```
 
-> 🧑‍💻 **IMPORTANT:** There are some additional links that need to be addressed. But it will be handled on my end of this milestone process. This how-to addresses what could only be done by each team member. Expect future updates that will require you to revisit your profile page's source code. It will be minor changes and bug fixes.
+> 🧑‍💻 **IMPORTANT:** There are some additional links that need to be addressed. But it will be handled on my end of this process for Milestone 0. This how-to addresses what could only be done by each team member. Expect future updates that will require you to revisit your profile page's source code. It may be minor changes and bug fixes.
 
 - [x] Part 2: Update the links in your profile source code for seamless web navigation.
 
@@ -75,7 +73,7 @@ Your _root_  (aka _Group-17-project-main_) should look like in the image below. 
 
 1. Return to _WinSCP_ to look at the right-hand side of the two window panes. You should see a folder _public_html_. Double-click to open it. 
 
-2. Return to Windows navigator. Select all of the files in the _Group-17-project-main_ folder (aka _root_) to _public_html_ folder in _WinSCP_ (the actual _root_  directory of your LAMP server). More to the point, the _public_html_ is the public root directory from which your page can be on the web.
+2. Return to Windows navigator. a) Select all of the files in the _Group-17-project-main_ folder (aka _root_). b) Drag and drop them into the _public_html_ folder in _WinSCP_ (the actual _root_  directory of your LAMP server). More to the point, the _public_html_ is the public root directory from which your page can be viewed on the web.
 
 The result should look like this.
 
@@ -85,6 +83,8 @@ The result should look like this.
 
 ![Rendering check](https://github.com/cen4010-fa21-g17/Group-17-project/blob/10017f09b9750bd988a0886ceb9373bbb4658432/lamp-upload-howto/7-rendering-check.png)
 
-> 🧑‍💻 **IMPORTANT:** If you at this point you see things that appear to be "broken" on your profile page, then return to the team GitHub. Click on the **Issues** tab where you can create an Issue. Take screenshots of the parts of your page that aren't loading properly. You can drag and drop the images right into the text field of the issue's editor. Add any necessary details. The issues tab is how we will address development from hereon formalize issue tracking and resolution. Beyond technical issues, hit me up in the group chat.
+> 🧑‍💻 **IMPORTANT:** If you at this point you see things that appear to be "broken" on your profile page, then return to the team GitHub. Click on the **Issues** tab where you can create an Issue. Take screenshots of the parts of your page that aren't loading properly. You can drag and drop the images right into the text field of the issue's editor. Add (type in) any necessary details as best you can. 
+
+> 📝  **Note:** The issues tab is how we will address development issues and bugs from hereon to formalize issue tracking and resolution. Beyond technical issues, hit me up in the group chat or email me.
 
 - [x] Part 3: Upload your now edited local copy to the root of your FAU LAMP server and test for rendering.
