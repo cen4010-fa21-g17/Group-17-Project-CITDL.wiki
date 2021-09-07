@@ -38,33 +38,48 @@ Your _root_  (aka _Group-17-project-main_) should look like in the image below. 
 
 ## Part 2: Update the links in your profile source code for seamless web navigation.
 
-1. Right-click on the _index_ file and open it with the **Brackets** as shown in the image below. (If for some reason the program doesn't show up for you as a default, search for it manually to open the file.)
+1. Right-click on the _index_ file and open it with the **Brackets** as shown in the image below. (If, for some reason, the program doesn't show up for you as a default, search for it manually to open the file.)
 
 ![Open index file](5)
 
-2. Copy the team URL: `https://lamp.cse.fau.edu/~cen4010_fa21_g17/index.html` and we will paste it in a few key pieces of `HTML` code.
+2. Look for lines 21-25 between the comments `<!--Navigation-->` `<!--Masthead-->`.
 
-3. Go to line 23 and look for the small highlighted portion shown below.
-
-![#top-page highlight](6)
-
-4. Within the `<a></a>` tags of line 23, set the cursor right before the hashtag that precedes `page-top` and Ctrl + Paste the team URL. Make sure it looks like below.
-
-> 📝 **Note:** You can simply copy-paste the code snippets if you find it to be easier. But do so with care so as not to alter any surrounding code.
+3. Copy the code snippet below and replace lines 21-25 with it. It will connect our individual profile pages with the team's main web page.
 
 ```html
-     <a class="navbar-brand" href="https://lamp.cse.fau.edu/~cen4010_fa21_g17/index.html#page-top"> ...
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+    <div class="container">
+        <a class="navbar-brand" href="https://lamp.cse.fau.edu/~cen4010_fa21_g17/index.html#page-top"><img src="assets/img/navbar-logo.png" alt="..." /></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+            Menu
+            <i class="fas fa-bars ms-1"></i>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarResponsive">
+            <ul class="navbar-nav text-uppercase ms-auto py-4 py-lg-0">
+                <li class="nav-item"><a class="nav-link" href="https://lamp.cse.fau.edu/~cen4010_fa21_g17/index.html#about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="https://lamp.cse.fau.edu/~cen4010_fa21_g17/index.html#team">Team</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
 ```
-5. Next, find lines 30-31. I'll demonstrate modifying line 30. Repeat the next step (Step 6) for Line 31.
 
-6. Like Step 4, but this time within the `<li</li> tags, Ctrl + Paste the team URL. The outcome should be as follows.
-
-```html
-     <li class="nav-item"><a class="nav-link" href="https://lamp.cse.fau.edu/~cen4010_fa21_g17/index.html#about">About</a></li>
-     <li class="nav-item"><a class="nav-link" href="https://lamp.cse.fau.edu/~cen4010_fa21_g17/index.html#team">Team</a></li>
-```
-> 📝  **Note:** Don't forget to repeat Step 6 for line 31.
+> 🧑‍💻 **IMPORTANT:** There are some additional links that need to be addressed. But it will be handled on my end of this milestone process. This how-to addresses what could only be done by each team member. Expect future updates that will require you to revisit your profile page's source code. It will be minor changes and bug fixes.
 
 - [x] Part 2: Update the links in your profile source code for seamless web navigation.
 
 ## Part 3: Upload your now edited local copy to the root of your FAU LAMP server and test for rendering.
+
+1. Return to _WinSCP_ to look at the right-hand side of the two window panes. You should see a folder _public_html_. Double-click to open it. 
+
+2. Return to Windows navigator. Select all of the files in the _Group-17-project-main_ folder (aka _root_) to _public_html_ folder in _WinSCP_ (the actual _root_  directory of your LAMP server). More to the point, the _public_html_ is the public root directory from which your page can be on the web.
+
+The result should look like this.
+
+![WinSCP upload finalized](6)
+
+3. Open a browser tab and navigate to your page to make sure it loads (renders) to look something like this template version I gave you in the previous how-to. Yours should reflect the changes that you made.
+
+![Rendering check](7)
+
+> 🧑‍💻 **IMPORTANT:** If you at this point you see things that appear to be "broken" on your profile page, then return to the team GitHub. Click on the **Issues** tab where you can create an Issue. Take screenshots of the parts of your page that aren't loading properly. You can drag and drop the images right into the text field of the issue's editor. Add any necessary details. The issues tab is how we will address development from hereon formalize issue tracking and resolution.
