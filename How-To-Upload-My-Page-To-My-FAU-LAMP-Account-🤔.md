@@ -13,7 +13,7 @@ We will do the following:
 
 1. Log into your FAU Windows 10 virtual desktop.
 
-2. a) Use the **Windows** key or click and search for the program _WinSCP_ and open it to see something like the following. b) Login with your login information.
+2. a) Use the **Windows** key or click and search for the program _WinSCP_ and open it to see something like the following. b) Log in with your login information.
 
 ![search WinSCP](https://github.com/cen4010-fa21-g17/Group-17-project/blob/14daea79d4de454596819395eea8ae9557dc6464/lamp-upload-howto/1-open-winscp.png)
 
@@ -23,13 +23,13 @@ We will do the following:
 
 ![Download team repo zip file](https://github.com/cen4010-fa21-g17/Group-17-project/blob/10017f09b9750bd988a0886ceb9373bbb4658432/lamp-upload-howto/3-download-team-repo-zip-file.png)
 
-4. a) Unzip it and b) drag the folder within it to the desktop. c) Open it and then open the _team_ folder where you added your modified `.html` member profile.
+4. a) Unzip it and b) drag the folder within it to the desktop. c) Open it and open the _team_ folder where you added your modified `.html` member profile.
 
 5. Drag and drop your file one directory back, which is the _Group-17-project-main_ folder. I will refer to this folder hereon as _root_.
 
-6. In the _root_, is the `index.html` file. Rename it _team-index_ without adding the file extension `.html`. (The Windows file system handles it automatically.) The purpose is to prevent the team page from loading on your server. We put your profile page in its place.
+6. In the _root_, is the `index.html` file. Rename it _team-index_ without adding the file extension `.html`. (The Windows file system handles it automatically.) The purpose is to prevent the team page from loading on your server. We are about o put your profile page in its place.
 
-Your _root_  (aka _Group-17-project-main_)file contents should look like the image below. (Don't worry about the casing of your name. We're about to rename it.)
+Your _root_  (aka _Group-17-project-main_) file contents should look like the image below. (Don't worry about the casing of your name. We're about to rename it.)
 
 ![Fully restructured root folder](https://github.com/cen4010-fa21-g17/Group-17-project/blob/10017f09b9750bd988a0886ceb9373bbb4658432/lamp-upload-howto/4-restructured-root-folder.png)
 
@@ -65,26 +65,26 @@ Your _root_  (aka _Group-17-project-main_)file contents should look like the ima
 </nav>
 ```
 
-> 🧑‍💻 **IMPORTANT:** There are some additional links that need to be addressed. But it will be handled on my end of this process for Milestone 0. This how-to addresses what could only be done by each team member. Expect future updates that will require you to revisit your profile page's source code. It may be minor changes and bug fixes.
+> 🧑‍💻 **IMPORTANT:** Some additional links need to be addressed. I will handle the links on my end of this process for Milestone 0. This how-to helps us to accomplish what could only be done by each team member. Expect future updates that will require you to revisit your profile page's source code. It may be minor changes and bug fixes.
 
 - [x] Part 2: Update the links in your profile source code for seamless web navigation.
 
 ## Part 3: Upload your now edited local copy to the root of your FAU LAMP server and test for rendering.
 
-1. Return to _WinSCP_ to look at the right-hand side of the two window panes. You should see a folder _public_html_. Double-click to open it. 
+1. Return to _WinSCP_ to look at the right-hand side of the two window panes. You should see a folder _public_html_—double-click to open it. 
 
-2. Return to Windows navigator. a) Select all of the files in the _Group-17-project-main_ folder (aka _root_). b) Drag and drop them into the _public_html_ folder in _WinSCP_ (the actual _root_  directory of your LAMP server). More to the point, the _public_html_ is the public root directory from which your page can be viewed on the web.
+2. Return to Windows navigator. a) Select all files in the _Group-17-project-main_ folder (aka _root_). b) Drag and drop them into the _public_html_ folder in _WinSCP_ (the actual _root_ directory of your LAMP server).
 
 The result should look like this.
 
 ![WinSCP upload finalized](https://github.com/cen4010-fa21-g17/Group-17-project/blob/10017f09b9750bd988a0886ceb9373bbb4658432/lamp-upload-howto/6-winscp-upload-finalized.png)
 
-3. Open a browser tab and navigate to your page to make sure it loads (renders) to look something like this template version I gave you in the previous how-to. Yours should reflect the changes that you made.
+3. Open a browser tab and navigate to your page to make sure it loads (renders) to look like the template version I gave you in the previous how-to. Yours should reflect the changes that you made.
 
 ![Rendering check](https://github.com/cen4010-fa21-g17/Group-17-project/blob/10017f09b9750bd988a0886ceb9373bbb4658432/lamp-upload-howto/7-rendering-check.png)
 
-> 🧑‍💻 **IMPORTANT:** If you at this point you see things that appear to be "broken" on your profile page, then return to the team GitHub. Click on the **Issues** tab where you can create an Issue. Take screenshots of the parts of your page that aren't loading properly. You can drag and drop the images right into the text field of the issue's editor. Add (type in) any necessary details as best you can. 
+> 🧑‍💻 **IMPORTANT:** If you at this point you see things that appear to be "broken" on your profile page, then return to the team GitHub. Click on the **Issues** tab where you can create an Issue. Take screenshots of the parts of your page that aren't loading properly. Then, you can drag and drop the images right into the text field of the issue's editor. Add (type in) any necessary details as best you can. Additionally, upload your index file. Thanks!
 
-> 📝  **Note:** The issues tab is how we will address development issues and bugs from hereon to formalize issue tracking and resolution. Beyond technical issues, hit me up in the group chat or email me.
+> 📝  **Note:** The issues tab is how we will address development issues and bugs from hereon to formalize issue tracking and resolution. Beyond technical issues, hit me up in the group chat, or feel free to email me.
 
 - [x] Part 3: Upload your now edited local copy to the root of your FAU LAMP server and test for rendering.
